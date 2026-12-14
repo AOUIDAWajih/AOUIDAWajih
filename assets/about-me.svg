@@ -29,33 +29,33 @@
 .cc4{animation:cc4 26s linear infinite}
 @keyframes cc4{0%,23.492%{opacity:0}23.531%,29.231%{opacity:1}29.269%,100%{opacity:0}}
 .cv5{animation:cv5 26s linear infinite}
-@keyframes cv5{0%,29.923%{transform:translateX(0);animation-timing-function:steps(63,end)}39.131%{transform:translateX(548.1px)}39.169%,100%{transform:translateX(900px)}}
+@keyframes cv5{0%,29.923%{transform:translateX(0);animation-timing-function:steps(73,end)}40.592%{transform:translateX(635.1px)}40.631%,100%{transform:translateX(900px)}}
 .cc5{animation:cc5 26s linear infinite}
-@keyframes cc5{0%,29.885%{opacity:0}29.923%,39.131%{opacity:1}39.169%,100%{opacity:0}}
+@keyframes cc5{0%,29.885%{opacity:0}29.923%,40.592%{opacity:1}40.631%,100%{opacity:0}}
 .cv6{animation:cv6 26s linear infinite}
-@keyframes cv6{0%,39.823%{transform:translateX(0);animation-timing-function:steps(71,end)}50.200%{transform:translateX(617.7px)}50.238%,100%{transform:translateX(900px)}}
+@keyframes cv6{0%,41.285%{transform:translateX(0);animation-timing-function:steps(71,end)}51.662%{transform:translateX(617.7px)}51.700%,100%{transform:translateX(900px)}}
 .cc6{animation:cc6 26s linear infinite}
-@keyframes cc6{0%,39.785%{opacity:0}39.823%,50.200%{opacity:1}50.238%,100%{opacity:0}}
+@keyframes cc6{0%,41.246%{opacity:0}41.285%,51.662%{opacity:1}51.700%,100%{opacity:0}}
 .cv7{animation:cv7 26s linear infinite}
-@keyframes cv7{0%,50.892%{transform:translateX(0);animation-timing-function:steps(62,end)}59.954%{transform:translateX(539.4px)}59.992%,100%{transform:translateX(900px)}}
+@keyframes cv7{0%,52.354%{transform:translateX(0);animation-timing-function:steps(62,end)}61.415%{transform:translateX(539.4px)}61.454%,100%{transform:translateX(900px)}}
 .cc7{animation:cc7 26s linear infinite}
-@keyframes cc7{0%,50.854%{opacity:0}50.892%,59.954%{opacity:1}59.992%,100%{opacity:0}}
+@keyframes cc7{0%,52.315%{opacity:0}52.354%,61.415%{opacity:1}61.454%,100%{opacity:0}}
 .cv8{animation:cv8 26s linear infinite}
-@keyframes cv8{0%,60.646%{transform:translateX(0);animation-timing-function:steps(21,end)}63.715%{transform:translateX(182.7px)}63.754%,100%{transform:translateX(900px)}}
+@keyframes cv8{0%,62.108%{transform:translateX(0);animation-timing-function:steps(21,end)}65.177%{transform:translateX(182.7px)}65.215%,100%{transform:translateX(900px)}}
 .cc8{animation:cc8 26s linear infinite}
-@keyframes cc8{0%,60.608%{opacity:0}60.646%,63.715%{opacity:1}63.754%,100%{opacity:0}}
+@keyframes cc8{0%,62.069%{opacity:0}62.108%,65.177%{opacity:1}65.215%,100%{opacity:0}}
 .cv9{animation:cv9 26s linear infinite}
-@keyframes cv9{0%,64.408%{transform:translateX(0);animation-timing-function:steps(75,end)}75.369%{transform:translateX(652.5px)}75.408%,100%{transform:translateX(900px)}}
+@keyframes cv9{0%,65.869%{transform:translateX(0);animation-timing-function:steps(75,end)}76.831%{transform:translateX(652.5px)}76.869%,100%{transform:translateX(900px)}}
 .cc9{animation:cc9 26s linear infinite}
-@keyframes cc9{0%,64.369%{opacity:0}64.408%,75.369%{opacity:1}75.408%,100%{opacity:0}}
+@keyframes cc9{0%,65.831%{opacity:0}65.869%,76.831%{opacity:1}76.869%,100%{opacity:0}}
 .cv10{animation:cv10 26s linear infinite}
-@keyframes cv10{0%,76.062%{transform:translateX(0);animation-timing-function:steps(20,end)}78.985%{transform:translateX(174.0px)}79.023%,100%{transform:translateX(900px)}}
+@keyframes cv10{0%,77.523%{transform:translateX(0);animation-timing-function:steps(20,end)}80.446%{transform:translateX(174.0px)}80.485%,100%{transform:translateX(900px)}}
 .cc10{animation:cc10 26s linear infinite}
-@keyframes cc10{0%,76.023%{opacity:0}76.062%,78.985%{opacity:1}79.023%,100%{opacity:0}}
+@keyframes cc10{0%,77.485%{opacity:0}77.523%,80.446%{opacity:1}80.485%,100%{opacity:0}}
 .outl{animation:outl 26s linear infinite}
-@keyframes outl{0%,80.446%{opacity:0}80.831%,100%{opacity:1}}
+@keyframes outl{0%,81.908%{opacity:0}82.292%,100%{opacity:1}}
 .curl{animation:curl 26s linear infinite}
-@keyframes curl{0%,81.600%{opacity:0}81.638%,100%{opacity:1}}
+@keyframes curl{0%,83.062%{opacity:0}83.100%,100%{opacity:1}}
 </style>
 <rect x="1" y="1" width="898" height="500" rx="14" fill="#0d1117" stroke="#30363d"/>
 <path d="M1 46 V15 A14 14 0 0 1 15 1 H885 A14 14 0 0 1 899 15 V46 Z" fill="#161b22"/>
@@ -84,7 +84,7 @@
 <text class="m" xml:space="preserve" x="78" y="196"><tspan fill="#c9d1d9">    </tspan><tspan fill="#79c0ff">currently  </tspan><tspan fill="#c9d1d9"> </tspan><tspan fill="#ff7b72">=</tspan><tspan fill="#c9d1d9"> </tspan><tspan fill="#a5d6ff">"Je construis Kachet"</tspan></text>
 <g class="cv4"><rect x="77" y="179" width="800" height="24" fill="#0d1117"/><rect class="cc4" x="78" y="182" width="8" height="18" fill="#22c55e"/></g>
 <text class="m" x="56" y="220" text-anchor="end" fill="#484f58" style="font-size:13px">7</text>
-<text class="m" xml:space="preserve" x="78" y="220"><tspan fill="#c9d1d9">    </tspan><tspan fill="#79c0ff">learning   </tspan><tspan fill="#c9d1d9"> </tspan><tspan fill="#ff7b72">=</tspan><tspan fill="#c9d1d9"> </tspan><tspan fill="#c9d1d9">[</tspan><tspan fill="#a5d6ff">"MLOps"</tspan><tspan fill="#c9d1d9">, </tspan><tspan fill="#a5d6ff">"Kubernetes"</tspan><tspan fill="#c9d1d9">, </tspan><tspan fill="#a5d6ff">"Gestion de clients"</tspan><tspan fill="#c9d1d9">]</tspan></text>
+<text class="m" xml:space="preserve" x="78" y="220"><tspan fill="#c9d1d9">    </tspan><tspan fill="#79c0ff">learning   </tspan><tspan fill="#c9d1d9"> </tspan><tspan fill="#ff7b72">=</tspan><tspan fill="#c9d1d9"> </tspan><tspan fill="#c9d1d9">[</tspan><tspan fill="#a5d6ff">"MLOps"</tspan><tspan fill="#c9d1d9">, </tspan><tspan fill="#a5d6ff">"Kubernetes"</tspan><tspan fill="#c9d1d9">, </tspan><tspan fill="#a5d6ff">"Gestion de clients"</tspan><tspan fill="#c9d1d9">, </tspan><tspan fill="#a5d6ff">"Docker"</tspan><tspan fill="#c9d1d9">]</tspan></text>
 <g class="cv5"><rect x="77" y="203" width="800" height="24" fill="#0d1117"/><rect class="cc5" x="78" y="206" width="8" height="18" fill="#22c55e"/></g>
 <text class="m" x="56" y="244" text-anchor="end" fill="#484f58" style="font-size:13px">8</text>
 <text class="m" xml:space="preserve" x="78" y="244"><tspan fill="#c9d1d9">    </tspan><tspan fill="#79c0ff">interests  </tspan><tspan fill="#c9d1d9"> </tspan><tspan fill="#ff7b72">=</tspan><tspan fill="#c9d1d9"> </tspan><tspan fill="#c9d1d9">[</tspan><tspan fill="#a5d6ff">"Data Engineer"</tspan><tspan fill="#c9d1d9">, </tspan><tspan fill="#a5d6ff">"Reinforcement Learning"</tspan><tspan fill="#c9d1d9">, </tspan><tspan fill="#a5d6ff">"DevOps"</tspan><tspan fill="#c9d1d9">]</tspan></text>
