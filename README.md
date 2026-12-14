@@ -1,61 +1,69 @@
-# 💫 Profil / Profile
+<div align="center">
 
-## 🇫🇷 Français
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Wajih%20Aouida&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Data%20Scientist%20%7C%20Ing%C3%A9nieur%20IA%20%7C%20Paris%20%F0%9F%87%AB%F0%9F%87%B7&descAlignY=55&descSize=18"/>
 
-🌟 **Je travaille actuellement sur**  
-Des projets en Intelligence Artificielle, notamment autour de la théorie des signatures, des LLMs, du NLP et de l’apprentissage profond.  
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=22C55E&center=true&vCenter=true&random=false&width=700&lines=Data+Scientist+%26+Ing%C3%A9nieur+IA;Machine+Learning+%7C+NLP+%7C+RAG;Backend+FastAPI+%26+PostgreSQL;Je+construis+Kachet)](https://git.io/typing-svg)
 
-🤝 **Je cherche à collaborer sur**  
-Des projets en Data Science, Machine Learning ou Deep Learning, notamment en Python (TensorFlow, PyTorch, Scikit-learn), ou dans des contextes de recherche appliquée.  
-
-🎓 **Statut actuel**  
-🎓 Récemment diplômé — Data Scientist & Ingénieur IA Junior, spécialisé en IA, NLP, analyse fonctionnelle et robustesse des modèles.  
-
-🔍 **Actuellement en recherche active d’un CDI** dans la Data Science ou l’Intelligence Artificielle.  
-
-🌱 **J’approfondis actuellement mes compétences en**  
-Développement de solutions complètes incluant pipelines MLOps, traitement de séries temporelles complexes, XAI et adaptation de domaine.  
-
-💬 **Interrogez-moi sur**  
-Mon expérience avec les modèles supervisés et non supervisés, le traitement du signal, la théorie des signatures, la gestion des données déséquilibrées, et les méthodes explicables.  
-
-⚡ **Le petit plus**  
-Je suis passionné par la création de solutions IA fiables, innovantes et robustes, avec une forte composante mathématique et une volonté d’impact réel.  
+</div>
 
 ---
 
-## 🇬🇧 English
+## 🌿 À propos
 
-🌟 **Currently working on**  
-Artificial Intelligence projects, particularly in signature theory, LLMs, NLP, and deep learning.  
+- 🎓 Master MIASHS (Lyon 2), spécialisé en Machine Learning, modélisation prédictive, NLP et systèmes RAG
+- 🏢 Ex-CTO et cofondateur de **Safe Predictive Innovation** : maintenance prédictive ML pour l'industrie
+- ⚡ Backend FastAPI/PostgreSQL : +500 transactions/min, latence < 100 ms, ETL > 1M lignes/jour
+- 🚀 Je construis **Kachet** : une carte de fidélité à tampons pour les commerces (FastAPI, Next.js, Docker)
+- 🏆 1ère place sur un challenge interne de résumé d'articles médicaux
+- 🔍 En recherche active d'un CDI en Data Science / IA
+- 📍 Paris, mobilité nationale · 🇫🇷 Français C2 · 🇬🇧 Anglais C2
 
-🤝 **Looking to collaborate on**  
-Data Science, Machine Learning, or Deep Learning projects, mainly in Python (TensorFlow, PyTorch, Scikit-learn), or in applied research contexts.  
+## 🌿 Projets
 
-🎓 **Current status**  
-🎓 Recently graduated — Data Scientist & Junior AI Engineer, specialized in AI, NLP, functional analysis, and model robustness.  
+| Domaine | Ce que j'ai fait |
+|---|---|
+| 👁️ Computer Vision | CNN et Vision Transformers, jusqu'à 94 % de précision |
+| 💬 NLP / LLM | Fine-tuning de BERT pour l'analyse de sentiment (> 92 %) |
+| 🔎 RAG | Recherche + LLM avec LangChain, pertinence des réponses +45 % |
+| 📈 Séries temporelles | Prévision de la demande avec XGBoost et LSTM |
+| 🏪 Kachet | Carte de fidélité à tampons pour commerces |
 
-🔍 **Actively seeking a full-time position** in Data Science or Artificial Intelligence.  
+👉 Tous mes projets académiques : [projets-academiques](https://github.com/AOUIDAWajih/projets-academiques)
 
-🌱 **Currently deepening my skills in**  
-Developing end-to-end solutions including MLOps pipelines, complex time series processing, XAI, and domain adaptation.  
+## 🌿 Technologies
 
-💬 **Ask me about**  
-My experience with supervised and unsupervised models, signal processing, signature theory, imbalanced data handling, and explainable methods.  
+<div align="center">
 
-⚡ **Fun fact / Extra**  
-I am passionate about building reliable, innovative, and robust AI solutions, with a strong mathematical foundation and a drive for real-world impact.  
+<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn,pandas,numpy,r,postgres,fastapi,flask,nextjs,docker,gitlab,git,gcp,hadoop,powerbi&theme=dark" alt="Technologies"/>
 
+</div>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/wajihaouida-data) 
+**ML / IA :** TensorFlow, PyTorch, Keras, Hugging Face, LangChain, XGBoost, spaCy
+**Données :** SQL (PostgreSQL, Oracle PL/SQL), ETL, BigQuery, Hadoop
+**MLOps :** Docker, CI/CD GitLab
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Julia](https://img.shields.io/badge/-Julia-9558B2?style=for-the-badge&logo=julia&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![OVH](https://img.shields.io/badge/ovh-%23123F6D.svg?style=for-the-badge&logo=ovh&logoColor=#123F6D) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Apache Hadoop](https://img.shields.io/badge/Apache%20Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![Snowflake](https://img.shields.io/badge/snowflake-%2329B5E8.svg?style=for-the-badge&logo=snowflake&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Ansible](https://img.shields.io/badge/ansible-%231A1918.svg?style=for-the-badge&logo=ansible&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=AOUIDAWajih&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=AOUIDAWajih&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=AOUIDAWajih&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AOUIDAWajih&theme=tokyonight)
+---
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 📊 Langages les plus utilisés
+
+<div align="center">
+
+<img height="190" alt="Langages les plus utilisés" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AOUIDAWajih&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=22c55e&text_color=c9d1d9"/>
+
+</div>
+
+---
+
+## 🤝 Me contacter
+
+<div align="center">
+
+<a href="https://aouidawajih.github.io/"><img src="https://skillicons.dev/icons?i=vercel&theme=dark" width="56" alt="Portfolio" title="Portfolio"/></a>&nbsp;&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/wajihaouida-data"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="56" alt="LinkedIn" title="LinkedIn"/></a>&nbsp;&nbsp;&nbsp;
+<a href="mailto:wajihbenaouida@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" width="56" alt="Email" title="Email"/></a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer"/>
+
+</div>
