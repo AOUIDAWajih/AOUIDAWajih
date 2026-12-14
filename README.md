@@ -29,7 +29,7 @@
 ## 🌿 Technologies
 
 <div align="center">
-  <img src="./assets/tech-stack.svg" alt="Technologies : Python, TensorFlow, PyTorch, Scikit-learn, LLM, LangChain, PostgreSQL, FastAPI, Docker" width="100%"/>
+  <img src="./assets/tech-stack.svg" alt="Stack technique : Python, TensorFlow, PyTorch, scikit-learn, FastAPI, PostgreSQL, Docker, Git" width="100%"/>
 </div>
 
 ---
@@ -48,13 +48,7 @@
 
 <div align="center">
 
-<img src="./assets/connect.svg" alt="Construisons quelque chose d utile ensemble. Portfolio aouidawajih.github.io, LinkedIn wajihaouida-data, email wajihbenaouida@gmail.com" width="100%"/>
-
-<br/><br/>
-
-<a href="https://aouidawajih.github.io/"><img src="https://skillicons.dev/icons?i=vercel&theme=dark" width="56" alt="Portfolio" title="Portfolio"/></a>&nbsp;&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/wajihaouida-data"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="56" alt="LinkedIn" title="LinkedIn"/></a>&nbsp;&nbsp;&nbsp;
-<a href="mailto:wajihbenaouida@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" width="56" alt="Email" title="Email"/></a>
+<img src="./assets/connect.svg" alt="Construisons quelque chose d utile ensemble. Portfolio aouidawajih.github.io, LinkedIn wajihaouida-data, GitHub AOUIDAWajih, email wajihbenaouida@gmail.com" width="100%"/>
 
 <br/><br/>
 

@@ -1,42 +1,113 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="400" viewBox="0 0 900 400" role="img" aria-label="À propos de Wajih Aouida : Data Scientist et ingénieur IA, master MIASHS, ex-CTO de Safe Predictive Innovation, backend FastAPI et PostgreSQL, construit Kachet, recherche un CDI en Data Science ou IA à Paris.">
-<defs><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#22c55e" stroke-opacity=".06"/></pattern>
-<clipPath id="k0"><rect class="w0" x="64" y="82" width="0" height="28"/></clipPath>
-<clipPath id="k1"><rect class="w1" x="44" y="116" width="0" height="28"/></clipPath>
-<clipPath id="k2"><rect class="w2" x="64" y="150" width="0" height="28"/></clipPath>
-<clipPath id="k3"><rect class="w3" x="44" y="184" width="0" height="28"/></clipPath>
-<clipPath id="k4"><rect class="w4" x="44" y="218" width="0" height="28"/></clipPath>
-<clipPath id="k5"><rect class="w5" x="44" y="252" width="0" height="28"/></clipPath>
-<clipPath id="k6"><rect class="w6" x="44" y="286" width="0" height="28"/></clipPath>
-<clipPath id="k7"><rect class="w7" x="44" y="320" width="0" height="28"/></clipPath>
-</defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="502" viewBox="0 0 900 502" role="img" aria-label="À propos de Wajih Aouida : Data Scientist et ingénieur IA à Paris, construit Kachet, apprend les LLM, le RAG et le MLOps, recherche un CDI en Data Science ou IA">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#22c55e" stop-opacity="0"/><stop offset=".5" stop-color="#22c55e"/><stop offset="1" stop-color="#22c55e" stop-opacity="0"/></linearGradient></defs>
 <style>
-.m{font-family:'Fira Code','JetBrains Mono','SF Mono',Consolas,'Courier New',monospace;font-size:15px;white-space:pre}
-.blink{animation:blink 1s steps(2,start) infinite}@keyframes blink{to{opacity:0}}
-.scan{animation:scan 6s linear infinite}@keyframes scan{from{transform:translateY(-10px)}to{transform:translateY(410px)}}
-.w0{animation:a0 0.18s steps(6,end) 0.4s forwards}@keyframes a0{to{width:80px}}
-.w1{animation:a1 1.41s steps(47,end) 0.83s forwards}@keyframes a1{to{width:490px}}
-.w2{animation:a2 0.42s steps(14,end) 2.49s forwards}@keyframes a2{to{width:160px}}
-.w3{animation:a3 1.80s steps(60,end) 3.16s forwards}@keyframes a3{to{width:620px}}
-.w4{animation:a4 1.59s steps(53,end) 5.21s forwards}@keyframes a4{to{width:550px}}
-.w5{animation:a5 1.89s steps(63,end) 7.05s forwards}@keyframes a5{to{width:650px}}
-.w6{animation:a6 1.86s steps(62,end) 9.19s forwards}@keyframes a6{to{width:640px}}
-.w7{animation:a7 1.98s steps(66,end) 11.30s forwards}@keyframes a7{to{width:680px}}
+.m{font-family:'Fira Code','JetBrains Mono','SF Mono',Consolas,'Courier New',monospace;font-size:14.5px;white-space:pre}
+.all{animation:all 26s linear infinite}
+@keyframes all{0%,88.077%{opacity:1}96.923%,100%{opacity:0}}
+.shim{animation:shim 5s ease-in-out infinite alternate}
+@keyframes shim{from{transform:translateX(-160px)}to{transform:translateX(160px)}}
+.blink{animation:blink 1s steps(2,start) infinite}
+@keyframes blink{to{opacity:0}}
+.cv0{animation:cv0 26s linear infinite}
+@keyframes cv0{0%,3.077%{transform:translateX(0);animation-timing-function:steps(12,end)}4.831%{transform:translateX(104.4px)}4.869%,100%{transform:translateX(900px)}}
+.cc0{animation:cc0 26s linear infinite}
+@keyframes cc0{0%,3.038%{opacity:0}3.077%,4.831%{opacity:1}4.869%,100%{opacity:0}}
+.cv1{animation:cv1 26s linear infinite}
+@keyframes cv1{0%,5.523%{transform:translateX(0);animation-timing-function:steps(32,end)}10.200%{transform:translateX(278.4px)}10.238%,100%{transform:translateX(900px)}}
+.cc1{animation:cc1 26s linear infinite}
+@keyframes cc1{0%,5.485%{opacity:0}5.523%,10.200%{opacity:1}10.238%,100%{opacity:0}}
+.cv2{animation:cv2 26s linear infinite}
+@keyframes cv2{0%,10.892%{transform:translateX(0);animation-timing-function:steps(33,end)}15.715%{transform:translateX(287.1px)}15.754%,100%{transform:translateX(900px)}}
+.cc2{animation:cc2 26s linear infinite}
+@keyframes cc2{0%,10.854%{opacity:0}10.892%,15.715%{opacity:1}15.754%,100%{opacity:0}}
+.cv3{animation:cv3 26s linear infinite}
+@keyframes cv3{0%,16.408%{transform:translateX(0);animation-timing-function:steps(44,end)}22.838%{transform:translateX(382.8px)}22.877%,100%{transform:translateX(900px)}}
+.cc3{animation:cc3 26s linear infinite}
+@keyframes cc3{0%,16.369%{opacity:0}16.408%,22.838%{opacity:1}22.877%,100%{opacity:0}}
+.cv4{animation:cv4 26s linear infinite}
+@keyframes cv4{0%,23.531%{transform:translateX(0);animation-timing-function:steps(39,end)}29.231%{transform:translateX(339.3px)}29.269%,100%{transform:translateX(900px)}}
+.cc4{animation:cc4 26s linear infinite}
+@keyframes cc4{0%,23.492%{opacity:0}23.531%,29.231%{opacity:1}29.269%,100%{opacity:0}}
+.cv5{animation:cv5 26s linear infinite}
+@keyframes cv5{0%,29.923%{transform:translateX(0);animation-timing-function:steps(42,end)}36.062%{transform:translateX(365.4px)}36.100%,100%{transform:translateX(900px)}}
+.cc5{animation:cc5 26s linear infinite}
+@keyframes cc5{0%,29.885%{opacity:0}29.923%,36.062%{opacity:1}36.100%,100%{opacity:0}}
+.cv6{animation:cv6 26s linear infinite}
+@keyframes cv6{0%,36.754%{transform:translateX(0);animation-timing-function:steps(60,end)}45.523%{transform:translateX(522.0px)}45.562%,100%{transform:translateX(900px)}}
+.cc6{animation:cc6 26s linear infinite}
+@keyframes cc6{0%,36.715%{opacity:0}36.754%,45.523%{opacity:1}45.562%,100%{opacity:0}}
+.cv7{animation:cv7 26s linear infinite}
+@keyframes cv7{0%,46.215%{transform:translateX(0);animation-timing-function:steps(54,end)}54.108%{transform:translateX(469.8px)}54.146%,100%{transform:translateX(900px)}}
+.cc7{animation:cc7 26s linear infinite}
+@keyframes cc7{0%,46.177%{opacity:0}46.215%,54.108%{opacity:1}54.146%,100%{opacity:0}}
+.cv8{animation:cv8 26s linear infinite}
+@keyframes cv8{0%,54.800%{transform:translateX(0);animation-timing-function:steps(21,end)}57.869%{transform:translateX(182.7px)}57.908%,100%{transform:translateX(900px)}}
+.cc8{animation:cc8 26s linear infinite}
+@keyframes cc8{0%,54.762%{opacity:0}54.800%,57.869%{opacity:1}57.908%,100%{opacity:0}}
+.cv9{animation:cv9 26s linear infinite}
+@keyframes cv9{0%,58.562%{transform:translateX(0);animation-timing-function:steps(75,end)}69.523%{transform:translateX(652.5px)}69.562%,100%{transform:translateX(900px)}}
+.cc9{animation:cc9 26s linear infinite}
+@keyframes cc9{0%,58.523%{opacity:0}58.562%,69.523%{opacity:1}69.562%,100%{opacity:0}}
+.cv10{animation:cv10 26s linear infinite}
+@keyframes cv10{0%,70.215%{transform:translateX(0);animation-timing-function:steps(20,end)}73.138%{transform:translateX(174.0px)}73.177%,100%{transform:translateX(900px)}}
+.cc10{animation:cc10 26s linear infinite}
+@keyframes cc10{0%,70.177%{opacity:0}70.215%,73.138%{opacity:1}73.177%,100%{opacity:0}}
+.outl{animation:outl 26s linear infinite}
+@keyframes outl{0%,74.600%{opacity:0}74.985%,100%{opacity:1}}
+.curl{animation:curl 26s linear infinite}
+@keyframes curl{0%,75.754%{opacity:0}75.792%,100%{opacity:1}}
 </style>
-<rect x="1" y="1" width="898" height="398" rx="14" fill="#0d1117" stroke="#22c55e" stroke-opacity=".3"/>
-<rect x="1" y="1" width="898" height="398" rx="14" fill="url(#grid)"/>
-<g clip-path="inset(0 round 14px)"><rect class="scan" x="0" y="0" width="900" height="2" fill="#22c55e" fill-opacity=".15"/></g>
-<path d="M1 41V15a14 14 0 0 1 14-14h870a14 14 0 0 1 14 14v26z" fill="#161b22"/>
-<circle cx="26" cy="21" r="6" fill="#ff5f56"/><circle cx="46" cy="21" r="6" fill="#ffbd2e"/><circle cx="66" cy="21" r="6" fill="#27c93f"/>
-<text class="m" x="360" y="26" fill="#8b949e" style="font-size:13px">wajih@profil: ~</text>
-<text class="m" x="44" y="100" fill="#22c55e">$</text>
-<text class="m" x="64" y="100" fill="#f0f6fc" clip-path="url(#k0)">whoami</text>
-<text class="m" x="44" y="134" fill="#c9d1d9" clip-path="url(#k1)">Wajih Aouida — Data Scientist &amp; Ingénieur IA</text>
-<text class="m" x="44" y="168" fill="#22c55e">$</text>
-<text class="m" x="64" y="168" fill="#f0f6fc" clip-path="url(#k2)">cat profil.txt</text>
-<text class="m" x="44" y="202" fill="#c9d1d9" clip-path="url(#k3)">&gt; Master MIASHS (Lyon 2) : ML, NLP, RAG, séries temporelles</text>
-<text class="m" x="44" y="236" fill="#c9d1d9" clip-path="url(#k4)">&gt; Ex-CTO et cofondateur de Safe Predictive Innovation</text>
-<text class="m" x="44" y="270" fill="#c9d1d9" clip-path="url(#k5)">&gt; Backend FastAPI / PostgreSQL : +500 transactions/min, &lt;100 ms</text>
-<text class="m" x="44" y="304" fill="#c9d1d9" clip-path="url(#k6)">&gt; En construction : Kachet, carte de fidélité pour commerces</text>
-<text class="m" x="44" y="338" fill="#c9d1d9" clip-path="url(#k7)">&gt; Recherche : CDI en Data Science / IA, Paris, mobilité nationale</text>
-<text class="m" x="44" y="372" fill="#22c55e">$</text><rect class="blink" x="62" y="358" width="9" height="18" fill="#22c55e"/>
+<rect x="1" y="1" width="898" height="500" rx="14" fill="#0d1117" stroke="#30363d"/>
+<path d="M1 46 V15 A14 14 0 0 1 15 1 H885 A14 14 0 0 1 899 15 V46 Z" fill="#161b22"/>
+<rect x="1" y="46" width="898" height="1" fill="#30363d"/>
+<rect class="shim" x="300.0" y="1" width="300" height="2" fill="url(#g)"/>
+<circle cx="26" cy="24.0" r="6.5" fill="#ff5f56"/>
+<circle cx="48" cy="24.0" r="6.5" fill="#ffbd2e"/>
+<circle cx="70" cy="24.0" r="6.5" fill="#27c93f"/>
+<text class="m" x="450.0" y="29.0" text-anchor="middle" fill="#8b949e" style="font-size:13px">wajih.py  -  ~/kachet</text>
+<text class="m" x="876" y="29.0" text-anchor="end" fill="#22c55e" style="font-size:12px">Python 3</text>
+<g class="all">
+<text class="m" x="56" y="76" text-anchor="end" fill="#484f58" style="font-size:13px">1</text>
+<text class="m" xml:space="preserve" x="78" y="76"><tspan fill="#ff7b72">class</tspan><tspan fill="#c9d1d9"> </tspan><tspan fill="#ffa657">Wajih</tspan><tspan fill="#c9d1d9">:</tspan></text>
+<g class="cv0"><rect x="77" y="59" width="800" height="24" fill="#0d1117"/><rect class="cc0" x="78" y="62" width="8" height="18" fill="#22c55e"/></g>
+<text class="m" x="56" y="100" text-anchor="end" fill="#484f58" style="font-size:13px">2</text>
+<text class="m" xml:space="preserve" x="78" y="100"><tspan fill="#c9d1d9">    </tspan><tspan fill="#79c0ff">name       </tspan><tspan fill="#c9d1d9"> </tspan><tspan fill="#ff7b72">=</tspan><tspan fill="#c9d1d9"> </tspan><tspan fill="#a5d6ff">"Wajih Aouida"</tspan></text>
+<g class="cv1"><rect x="77" y="83" width="800" height="24" fill="#0d1117"/><rect class="cc1" x="78" y="86" width="8" height="18" fill="#22c55e"/></g>
+<text class="m" x="56" y="124" text-anchor="end" fill="#484f58" style="font-size:13px">3</text>
+<text class="m" xml:space="preserve" x="78" y="124"><tspan fill="#c9d1d9">    </tspan><tspan fill="#79c0ff">location   </tspan><tspan fill="#c9d1d9"> </tspan><tspan fill="#ff7b72">=</tspan><tspan fill="#c9d1d9"> </tspan><tspan fill="#a5d6ff">"Paris, France"</tspan></text>
+<g class="cv2"><rect x="77" y="107" width="800" height="24" fill="#0d1117"/><rect class="cc2" x="78" y="110" width="8" height="18" fill="#22c55e"/></g>
+<text class="m" x="56" y="148" text-anchor="end" fill="#484f58" style="font-size:13px">4</text>
+<text class="m" xml:space="preserve" x="78" y="148"><tspan fill="#c9d1d9">    </tspan><tspan fill="#79c0ff">email      </tspan><tspan fill="#c9d1d9"> </tspan><tspan fill="#ff7b72">=</tspan><tspan fill="#c9d1d9"> </tspan><tspan fill="#a5d6ff">"wajihbenaouida@gmail.com"</tspan></text>
+<g class="cv3"><rect x="77" y="131" width="800" height="24" fill="#0d1117"/><rect class="cc3" x="78" y="134" width="8" height="18" fill="#22c55e"/></g>
+<text class="m" x="56" y="172" text-anchor="end" fill="#484f58" style="font-size:13px">5</text>
+<text class="m" x="56" y="196" text-anchor="end" fill="#484f58" style="font-size:13px">6</text>
+<text class="m" xml:space="preserve" x="78" y="196"><tspan fill="#c9d1d9">    </tspan><tspan fill="#79c0ff">currently  </tspan><tspan fill="#c9d1d9"> </tspan><tspan fill="#ff7b72">=</tspan><tspan fill="#c9d1d9"> </tspan><tspan fill="#a5d6ff">"Je construis Kachet"</tspan></text>
+<g class="cv4"><rect x="77" y="179" width="800" height="24" fill="#0d1117"/><rect class="cc4" x="78" y="182" width="8" height="18" fill="#22c55e"/></g>
+<text class="m" x="56" y="220" text-anchor="end" fill="#484f58" style="font-size:13px">7</text>
+<text class="m" xml:space="preserve" x="78" y="220"><tspan fill="#c9d1d9">    </tspan><tspan fill="#79c0ff">learning   </tspan><tspan fill="#c9d1d9"> </tspan><tspan fill="#ff7b72">=</tspan><tspan fill="#c9d1d9"> </tspan><tspan fill="#c9d1d9">[</tspan><tspan fill="#a5d6ff">"LLMs"</tspan><tspan fill="#c9d1d9">, </tspan><tspan fill="#a5d6ff">"RAG"</tspan><tspan fill="#c9d1d9">, </tspan><tspan fill="#a5d6ff">"MLOps"</tspan><tspan fill="#c9d1d9">]</tspan></text>
+<g class="cv5"><rect x="77" y="203" width="800" height="24" fill="#0d1117"/><rect class="cc5" x="78" y="206" width="8" height="18" fill="#22c55e"/></g>
+<text class="m" x="56" y="244" text-anchor="end" fill="#484f58" style="font-size:13px">8</text>
+<text class="m" xml:space="preserve" x="78" y="244"><tspan fill="#c9d1d9">    </tspan><tspan fill="#79c0ff">interests  </tspan><tspan fill="#c9d1d9"> </tspan><tspan fill="#ff7b72">=</tspan><tspan fill="#c9d1d9"> </tspan><tspan fill="#c9d1d9">[</tspan><tspan fill="#a5d6ff">"Data Science"</tspan><tspan fill="#c9d1d9">, </tspan><tspan fill="#a5d6ff">"NLP"</tspan><tspan fill="#c9d1d9">, </tspan><tspan fill="#a5d6ff">"Backend FastAPI"</tspan><tspan fill="#c9d1d9">]</tspan></text>
+<g class="cv6"><rect x="77" y="227" width="800" height="24" fill="#0d1117"/><rect class="cc6" x="78" y="230" width="8" height="18" fill="#22c55e"/></g>
+<text class="m" x="56" y="268" text-anchor="end" fill="#484f58" style="font-size:13px">9</text>
+<text class="m" x="56" y="292" text-anchor="end" fill="#484f58" style="font-size:13px">10</text>
+<text class="m" xml:space="preserve" x="78" y="292"><tspan fill="#c9d1d9">    </tspan><tspan fill="#79c0ff">looking_for</tspan><tspan fill="#c9d1d9"> </tspan><tspan fill="#ff7b72">=</tspan><tspan fill="#c9d1d9"> </tspan><tspan fill="#a5d6ff">"Un CDI en Data Science / IA, Paris"</tspan></text>
+<g class="cv7"><rect x="77" y="275" width="800" height="24" fill="#0d1117"/><rect class="cc7" x="78" y="278" width="8" height="18" fill="#22c55e"/></g>
+<text class="m" x="56" y="316" text-anchor="end" fill="#484f58" style="font-size:13px">11</text>
+<text class="m" x="56" y="340" text-anchor="end" fill="#484f58" style="font-size:13px">12</text>
+<text class="m" xml:space="preserve" x="78" y="340"><tspan fill="#c9d1d9">    </tspan><tspan fill="#ff7b72">def</tspan><tspan fill="#c9d1d9"> </tspan><tspan fill="#d2a8ff">say_hi</tspan><tspan fill="#c9d1d9">(</tspan><tspan fill="#ffa657">self</tspan><tspan fill="#c9d1d9">):</tspan></text>
+<g class="cv8"><rect x="77" y="323" width="800" height="24" fill="#0d1117"/><rect class="cc8" x="78" y="326" width="8" height="18" fill="#22c55e"/></g>
+<text class="m" x="56" y="364" text-anchor="end" fill="#484f58" style="font-size:13px">13</text>
+<text class="m" xml:space="preserve" x="78" y="364"><tspan fill="#c9d1d9">        </tspan><tspan fill="#d2a8ff">print</tspan><tspan fill="#c9d1d9">(</tspan><tspan fill="#a5d6ff">"Merci de votre visite ! Construisons quelque chose d'utile"</tspan><tspan fill="#c9d1d9">)</tspan></text>
+<g class="cv9"><rect x="77" y="347" width="800" height="24" fill="#0d1117"/><rect class="cc9" x="78" y="350" width="8" height="18" fill="#22c55e"/></g>
+<text class="m" xml:space="preserve" x="78" y="396"><tspan fill="#22c55e">&gt;&gt;&gt;</tspan><tspan fill="#c9d1d9"> </tspan><tspan fill="#ffa657">Wajih</tspan><tspan fill="#c9d1d9">().</tspan><tspan fill="#d2a8ff">say_hi</tspan><tspan fill="#c9d1d9">()</tspan></text>
+<g class="cv10"><rect x="77" y="379" width="800" height="24" fill="#0d1117"/><rect class="cc10" x="78" y="382" width="8" height="18" fill="#22c55e"/></g>
+<text class="m outl" x="78" y="420" fill="#7ee787">Merci de votre visite ! Construisons quelque chose d'utile</text>
+<g class="curl"><text class="m" x="78" y="444" fill="#22c55e">&gt;&gt;&gt;</text><rect class="blink" x="112.8" y="430" width="8" height="18" fill="#22c55e"/></g>
+</g>
+<path d="M1 472 H899 V487 A14 14 0 0 1 885 501 H15 A14 14 0 0 1 1 487 Z" fill="#161b22"/>
+<rect x="1" y="472" width="898" height="1" fill="#30363d"/>
+<circle class="blink" cx="24" cy="487" r="4" fill="#22c55e"/>
+<text class="m" x="36" y="491" fill="#22c55e" style="font-size:12px">en cours : Kachet</text>
+<text class="m" x="876" y="491" text-anchor="end" fill="#8b949e" style="font-size:12px">UTF-8  |  Paris  |  ouvert aux opportunités</text>
 </svg>
