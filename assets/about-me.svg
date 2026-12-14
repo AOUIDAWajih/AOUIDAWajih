@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="400" viewBox="0 0 900 400" role="img" aria-label="À propos de Wajih Aouida : Data Scientist et ingénieur IA, master MIASHS, ex-CTO de Safe Predictive Innovation, backend FastAPI et PostgreSQL, construit Kachet, recherche un CDI en Data Science ou IA à Paris.">
+<defs><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#22c55e" stroke-opacity=".06"/></pattern>
+<clipPath id="k0"><rect class="w0" x="64" y="82" width="0" height="28"/></clipPath>
+<clipPath id="k1"><rect class="w1" x="44" y="116" width="0" height="28"/></clipPath>
+<clipPath id="k2"><rect class="w2" x="64" y="150" width="0" height="28"/></clipPath>
+<clipPath id="k3"><rect class="w3" x="44" y="184" width="0" height="28"/></clipPath>
+<clipPath id="k4"><rect class="w4" x="44" y="218" width="0" height="28"/></clipPath>
+<clipPath id="k5"><rect class="w5" x="44" y="252" width="0" height="28"/></clipPath>
+<clipPath id="k6"><rect class="w6" x="44" y="286" width="0" height="28"/></clipPath>
+<clipPath id="k7"><rect class="w7" x="44" y="320" width="0" height="28"/></clipPath>
+</defs>
+<style>
+.m{font-family:'Fira Code','JetBrains Mono','SF Mono',Consolas,'Courier New',monospace;font-size:15px;white-space:pre}
+.blink{animation:blink 1s steps(2,start) infinite}@keyframes blink{to{opacity:0}}
+.scan{animation:scan 6s linear infinite}@keyframes scan{from{transform:translateY(-10px)}to{transform:translateY(410px)}}
+.w0{animation:a0 0.18s steps(6,end) 0.4s forwards}@keyframes a0{to{width:80px}}
+.w1{animation:a1 1.41s steps(47,end) 0.83s forwards}@keyframes a1{to{width:490px}}
+.w2{animation:a2 0.42s steps(14,end) 2.49s forwards}@keyframes a2{to{width:160px}}
+.w3{animation:a3 1.80s steps(60,end) 3.16s forwards}@keyframes a3{to{width:620px}}
+.w4{animation:a4 1.59s steps(53,end) 5.21s forwards}@keyframes a4{to{width:550px}}
+.w5{animation:a5 1.89s steps(63,end) 7.05s forwards}@keyframes a5{to{width:650px}}
+.w6{animation:a6 1.86s steps(62,end) 9.19s forwards}@keyframes a6{to{width:640px}}
+.w7{animation:a7 1.98s steps(66,end) 11.30s forwards}@keyframes a7{to{width:680px}}
+</style>
+<rect x="1" y="1" width="898" height="398" rx="14" fill="#0d1117" stroke="#22c55e" stroke-opacity=".3"/>
+<rect x="1" y="1" width="898" height="398" rx="14" fill="url(#grid)"/>
+<g clip-path="inset(0 round 14px)"><rect class="scan" x="0" y="0" width="900" height="2" fill="#22c55e" fill-opacity=".15"/></g>
+<path d="M1 41V15a14 14 0 0 1 14-14h870a14 14 0 0 1 14 14v26z" fill="#161b22"/>
+<circle cx="26" cy="21" r="6" fill="#ff5f56"/><circle cx="46" cy="21" r="6" fill="#ffbd2e"/><circle cx="66" cy="21" r="6" fill="#27c93f"/>
+<text class="m" x="360" y="26" fill="#8b949e" style="font-size:13px">wajih@profil: ~</text>
+<text class="m" x="44" y="100" fill="#22c55e">$</text>
+<text class="m" x="64" y="100" fill="#f0f6fc" clip-path="url(#k0)">whoami</text>
+<text class="m" x="44" y="134" fill="#c9d1d9" clip-path="url(#k1)">Wajih Aouida — Data Scientist &amp; Ingénieur IA</text>
+<text class="m" x="44" y="168" fill="#22c55e">$</text>
+<text class="m" x="64" y="168" fill="#f0f6fc" clip-path="url(#k2)">cat profil.txt</text>
+<text class="m" x="44" y="202" fill="#c9d1d9" clip-path="url(#k3)">&gt; Master MIASHS (Lyon 2) : ML, NLP, RAG, séries temporelles</text>
+<text class="m" x="44" y="236" fill="#c9d1d9" clip-path="url(#k4)">&gt; Ex-CTO et cofondateur de Safe Predictive Innovation</text>
+<text class="m" x="44" y="270" fill="#c9d1d9" clip-path="url(#k5)">&gt; Backend FastAPI / PostgreSQL : +500 transactions/min, &lt;100 ms</text>
+<text class="m" x="44" y="304" fill="#c9d1d9" clip-path="url(#k6)">&gt; En construction : Kachet, carte de fidélité pour commerces</text>
+<text class="m" x="44" y="338" fill="#c9d1d9" clip-path="url(#k7)">&gt; Recherche : CDI en Data Science / IA, Paris, mobilité nationale</text>
+<text class="m" x="44" y="372" fill="#22c55e">$</text><rect class="blink" x="62" y="358" width="9" height="18" fill="#22c55e"/>
+</svg>

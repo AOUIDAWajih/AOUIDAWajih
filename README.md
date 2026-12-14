@@ -10,13 +10,9 @@
 
 ## 🌿 À propos
 
-- 🎓 Master MIASHS (Lyon 2), spécialisé en Machine Learning, modélisation prédictive, NLP et systèmes RAG
-- 🏢 Ex-CTO et cofondateur de **Safe Predictive Innovation** : maintenance prédictive ML pour l'industrie
-- ⚡ Backend FastAPI/PostgreSQL : +500 transactions/min, latence < 100 ms, ETL > 1M lignes/jour
-- 🚀 Je construis **Kachet** : une carte de fidélité à tampons pour les commerces (FastAPI, Next.js, Docker)
-- 🏆 1ère place sur un challenge interne de résumé d'articles médicaux
-- 🔍 En recherche active d'un CDI en Data Science / IA
-- 📍 Paris, mobilité nationale · 🇫🇷 Français C2 · 🇬🇧 Anglais C2
+<div align="center">
+  <img src="./assets/about-me.svg" alt="À propos de Wajih Aouida : Data Scientist et ingénieur IA, master MIASHS, ex-CTO de Safe Predictive Innovation, backend FastAPI et PostgreSQL, construit Kachet, recherche un CDI en Data Science ou IA" width="100%"/>
+</div>
 
 ## 🌿 Projets
 
@@ -33,14 +29,8 @@
 ## 🌿 Technologies
 
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn,pandas,numpy,r,postgres,fastapi,flask,nextjs,docker,gitlab,git,gcp,hadoop,powerbi&theme=dark" alt="Technologies"/>
-
+  <img src="./assets/tech-stack.svg" alt="Technologies : Python, TensorFlow, PyTorch, Scikit-learn, LLM, LangChain, PostgreSQL, FastAPI, Docker" width="100%"/>
 </div>
-
-**ML / IA :** TensorFlow, PyTorch, Keras, Hugging Face, LangChain, XGBoost, spaCy
-**Données :** SQL (PostgreSQL, Oracle PL/SQL), ETL, BigQuery, Hadoop
-**MLOps :** Docker, CI/CD GitLab
 
 ---
 
@@ -58,9 +48,17 @@
 
 <div align="center">
 
+<img src="./assets/connect.svg" alt="Construisons quelque chose d utile ensemble. Portfolio aouidawajih.github.io, LinkedIn wajihaouida-data, email wajihbenaouida@gmail.com" width="100%"/>
+
+<br/><br/>
+
 <a href="https://aouidawajih.github.io/"><img src="https://skillicons.dev/icons?i=vercel&theme=dark" width="56" alt="Portfolio" title="Portfolio"/></a>&nbsp;&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/wajihaouida-data"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="56" alt="LinkedIn" title="LinkedIn"/></a>&nbsp;&nbsp;&nbsp;
 <a href="mailto:wajihbenaouida@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" width="56" alt="Email" title="Email"/></a>
+
+<br/><br/>
+
+<img src="https://count.getloli.com/@:AOUIDAWajih?theme=ai-1&padding=7&scale=1&align=bottom&pixelated=1&darkmode=1"/>
 
 <br/><br/>
 
