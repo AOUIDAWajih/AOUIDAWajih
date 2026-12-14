@@ -30,11 +30,8 @@
 <text class="m f" style="animation-delay:1.35s" x="64" y="216" font-size="14" fill="#8b949e" xml:space="preserve">linkedin  </text>
 <text class="m f" style="animation-delay:1.35s" x="170" y="216" font-size="14" fill="#e6edf3">in/wajihaouida-data</text>
 <text class="m f" style="animation-delay:1.6s" x="44" y="242" font-size="14" fill="#22c55e">&gt;</text>
-<text class="m f" style="animation-delay:1.6s" x="64" y="242" font-size="14" fill="#8b949e" xml:space="preserve">github    </text>
-<text class="m f" style="animation-delay:1.6s" x="170" y="242" font-size="14" fill="#e6edf3">AOUIDAWajih</text>
-<text class="m f" style="animation-delay:1.85s" x="44" y="268" font-size="14" fill="#22c55e">&gt;</text>
-<text class="m f" style="animation-delay:1.85s" x="64" y="268" font-size="14" fill="#8b949e" xml:space="preserve">email     </text>
-<text class="m f" style="animation-delay:1.85s" x="170" y="268" font-size="14" fill="#e6edf3">wajihbenaouida@gmail.com</text>
+<text class="m f" style="animation-delay:1.6s" x="64" y="242" font-size="14" fill="#8b949e" xml:space="preserve">email     </text>
+<text class="m f" style="animation-delay:1.6s" x="170" y="242" font-size="14" fill="#e6edf3">wajihbenaouida@gmail.com</text>
 <circle cx="700" cy="150" r="98" fill="none" stroke="#22c55e" stroke-opacity=".35" stroke-dasharray="3 7"><animateTransform attributeName="transform" type="rotate" from="360 700 150" to="0 700 150" dur="40s" repeatCount="indefinite"/></circle>
 <circle cx="700" cy="150" r="132" fill="none" stroke="#22c55e" stroke-opacity=".12"/>
 <circle cx="700" cy="150" r="46" fill="none" stroke="#22c55e" stroke-width="2"><animate attributeName="r" values="46;78" dur="3s" begin="0s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".6;0" dur="3s" begin="0s" repeatCount="indefinite"/></circle>

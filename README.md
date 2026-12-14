@@ -48,11 +48,7 @@
 
 <div align="center">
 
-<img src="./assets/connect.svg" alt="Construisons quelque chose d utile ensemble. Portfolio aouidawajih.github.io, LinkedIn wajihaouida-data, GitHub AOUIDAWajih, email wajihbenaouida@gmail.com" width="100%"/>
-
-<br/><br/>
-
-<img src="https://count.getloli.com/@:AOUIDAWajih?theme=ai-1&padding=7&scale=1&align=bottom&pixelated=1&darkmode=1"/>
+<img src="./assets/connect.svg" alt="Construisons quelque chose d utile ensemble. Portfolio aouidawajih.github.io, LinkedIn wajihaouida-data, email wajihbenaouida@gmail.com" width="100%"/>
 
 <br/><br/>
 
