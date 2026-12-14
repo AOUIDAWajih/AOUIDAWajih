@@ -14,6 +14,14 @@
   <img src="./assets/about-me.svg" alt="À propos de Wajih Aouida : Data Scientist et ingénieur IA, master MIASHS, ex-CTO de Safe Predictive Innovation, backend FastAPI et PostgreSQL, construit Kachet, recherche un CDI en Data Science ou IA" width="100%"/>
 </div>
 
+## 🌿 Technologies
+
+<div align="center">
+  <img src="./assets/tech-stack.svg" alt="Stack technique : Python, TensorFlow, PyTorch, scikit-learn, FastAPI, PostgreSQL, Docker, Git" width="100%"/>
+</div>
+
+---
+
 ## 🌿 Projets
 
 | Domaine | Ce que j'ai fait |
@@ -25,22 +33,6 @@
 | 🏪 Kachet | Carte de fidélité à tampons pour commerces |
 
 👉 Tous mes projets académiques : [projets-academiques](https://github.com/AOUIDAWajih/projets-academiques)
-
-## 🌿 Technologies
-
-<div align="center">
-  <img src="./assets/tech-stack.svg" alt="Stack technique : Python, TensorFlow, PyTorch, scikit-learn, FastAPI, PostgreSQL, Docker, Git" width="100%"/>
-</div>
-
----
-
-## 📊 Langages les plus utilisés
-
-<div align="center">
-
-<img height="190" alt="Langages les plus utilisés" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AOUIDAWajih&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=22c55e&text_color=c9d1d9"/>
-
-</div>
 
 ---
 
